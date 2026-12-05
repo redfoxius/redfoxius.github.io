@@ -2,8 +2,10 @@
 title: Vervechka
 summary: A platform for small private schools in Ukraine. Parents see their child's day, photos, menu and payments; the school runs contracts, invoices, the class journal and communication.
 group: product
-status: Design stage, preparing a pilot
-stack: [Go, PostgreSQL, River, React, React Native (planned)]
+status: In development, public demo live
+stack: [Go, PostgreSQL, River, OpenAPI, React, React Native (planned)]
+links:
+  - { label: Live demo (demoschool.pp.ua), href: "https://demoschool.pp.ua" }
 order: 3
 ---
 
@@ -21,17 +23,30 @@ hand; it is also a Hutsul brass necklace.
 
 ## Where it is now
 
-The project is at the design stage, and I'm treating the design as a deliverable in its own
-right:
+The design came first and is now being built, one vertical slice at a time. Phases 0 to 3 of
+the roadmap are implemented:
 
-- an architecture document covering hosting, resource estimates, the data model, security, the
-  parents' app, payments, the camp, Telegram and Google Drive integration, and a roadmap;
-- market research on school software in Ukraine and the niche this fills;
-- a complete PostgreSQL schema for one school (99 tables) with functions for a pupil's agenda,
-  "what is happening right now" and a billing preview;
-- ten scenario tests against that schema, including the real structure of the pilot school with
-  a mixed-age class, a child's day, the holiday camp, several payment recipients for one child,
-  and a child enrolled in more than one unit.
+- **Foundation and platform core:** one image and one binary (API and worker modes), OpenAPI as
+  the single contract with generated Go and TypeScript code, staff and parent sign-in with
+  second factors, a policy layer, an audit log of actions on children's data, field encryption,
+  signed file URLs, a River job queue and school settings.
+- **People and structure:** pupils, guardians, staff, combined classes, enrollment, consents,
+  pickup persons, profile photos and bulk import from spreadsheets.
+- **School day:** subjects and timetable, bell schedules, substitutions, attendance, pickup, the
+  daily routine, the menu and a "what is happening now" view, with a web cabinet for staff.
+- **Schema:** a PostgreSQL schema for one school (100+ tables, 28 migrations) covered by
+  scenario tests, including the real structure of the pilot school with a mixed-age class, the
+  holiday camp, and a child enrolled in more than one unit.
+
+The parents' mobile app (React Native and Expo) is next; its spec is approved.
+
+### Try it
+
+A public demo school runs on invented data: **[demoschool.pp.ua](https://demoschool.pp.ua)**.
+Sign in as `admin` with the password `admin`, and enter any six digits as the second factor
+(the demo skips it for that one login only). It resets every night, so feel free to break
+things. Mail never leaves the demo, and there are no SMS, Telegram or payment integrations
+behind it.
 
 The pilots are planned with two independent organisations in different cities, each running a
 development centre, a kindergarten and a primary school. The real pilot school has 16 children,
@@ -74,4 +89,4 @@ separate recipients for tuition, clubs and meals where the school needs it. It s
 problem (parents knowing what to pay and to whom) without a payment provider, contracts or
 compliance work before the product has proven itself.
 
-The design documents are private. I'm happy to walk through them on a call.
+The source code and design documents are private. I'm happy to walk through the architecture and the code on a call.
