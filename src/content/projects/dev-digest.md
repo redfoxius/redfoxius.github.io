@@ -7,7 +7,7 @@ stack: [TypeScript, Fastify, Next.js 15, Drizzle, PostgreSQL, pgvector, LLM APIs
 links:
   - { label: My fork on GitHub, href: "https://github.com/redfoxius/dev-digest" }
   - { label: Original starter, href: "https://github.com/ai-agentic-engineering-neo/dev-digest" }
-order: 5
+order: 9
 ---
 
 ## Where it started
