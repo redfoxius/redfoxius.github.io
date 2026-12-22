@@ -2,8 +2,10 @@
 title: Wolf Host
 summary: A browser turn-based tactical RPG set in an alternative-history Cossack Sich. Grid battles with action points, a hero who grows between the magic of the kharakternyks and the gunpowder of the gunners, dungeons and a shared steppe. Every rule runs on an authoritative Go server.
 group: product
-status: In development, pilot playable, online release planned
+status: Live at wolfhost.online, in active development
 stack: [Go, PostgreSQL, WebSocket, Protobuf, TypeScript, Preact, PixiJS, Prometheus, Grafana]
+links:
+  - { label: Play at wolfhost.online, href: "https://wolfhost.online" }
 order: 4
 ---
 
@@ -36,7 +38,7 @@ time. Stages 0 to 18 are done:
 - a stash and a treasury, mastery that grows from using a weapon or spell, quests, chat channels,
   presence, reports and moderation.
 
-The road to the first online release (professions, crafting, player trading, PvP, more dungeons up
+The road to the first full release (professions, crafting, player trading, PvP, more dungeons up
 to level 25) is planned as roughly twenty more stages.
 
 ## Architecture
