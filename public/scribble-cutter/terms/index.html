@@ -400,7 +400,7 @@ if (!location.hash) {
   var pick = (navigator.languages || [navigator.language]).map(function (l) {
     return ids.indexOf(l) >= 0 ? l : (ids.indexOf(l.split("-")[0]) >= 0 ? l.split("-")[0] : (l.indexOf("pt") === 0 ? "pt-BR" : null));
   }).filter(Boolean)[0];
-  if (pick && pick !== "uk") history.replaceState(null, "", "#" + pick);
+  if (pick && pick !== "uk") location.replace("#" + pick);
 }
 </script>
 </body>
