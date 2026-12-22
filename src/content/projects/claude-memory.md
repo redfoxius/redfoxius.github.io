@@ -7,7 +7,7 @@ stack: [Go, PostgreSQL, pgvector, Ollama (bge-m3), MCP]
 links:
   - { label: Code on GitHub, href: "https://github.com/redfoxius/claude-memory" }
   - { label: Documentation, href: "https://redfoxius.github.io/claude-memory/" }
-order: 4
+order: 7
 ---
 
 ## The problem

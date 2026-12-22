@@ -3,7 +3,7 @@ title: Vervechka
 summary: A platform for small private schools in Ukraine. Parents see their child's day, photos, menu and payments; the school runs contracts, invoices, the class journal and communication.
 group: product
 status: In development, public demo live
-stack: [Go, PostgreSQL, River, OpenAPI, React, React Native (planned)]
+stack: [Go, PostgreSQL, River, OpenAPI, React, React Native, Expo]
 links:
   - { label: Live demo (demoschool.pp.ua), href: "https://demoschool.pp.ua" }
 order: 3
@@ -33,12 +33,17 @@ the roadmap are implemented:
 - **People and structure:** pupils, guardians, staff, combined classes, enrollment, consents,
   pickup persons, profile photos and bulk import from spreadsheets.
 - **School day:** subjects and timetable, bell schedules, substitutions, attendance, pickup, the
-  daily routine, the menu and a "what is happening now" view, with a web cabinet for staff.
+  daily routine, the menu and a "what is happening now" view, with a web cabinet for staff, and a
+  manual "children in shelter" alert for air raids that a school can raise for one of its units.
 - **Schema:** a PostgreSQL schema for one school (100+ tables, 28 migrations) covered by
   scenario tests, including the real structure of the pilot school with a mixed-age class, the
   holiday camp, and a child enrolled in more than one unit.
 
-The parents' mobile app (React Native and Expo) is next; its spec is approved.
+Phase 4, the parents' mobile app (React Native and Expo), is under way. Its foundation is merged:
+the generated API client, five tabs with a pupil switcher, sign-in with only the methods the school
+has enabled, re-entry by PIN or biometrics, and a minimum-version check that asks for an update.
+The "Today", "Family" and "Learning" tabs are specified and planned, and test builds for the stores
+come next.
 
 ### Try it
 

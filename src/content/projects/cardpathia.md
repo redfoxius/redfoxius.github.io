@@ -2,9 +2,9 @@
 title: Cardpathia
 summary: A card roguelite built on Carpathian folklore, for Android. You walk through four acts as a shapeshifter, build a deck of spells and switch between Man and Wolf mid-battle. Nine languages, a separate free edition, and a bot-driven balance simulator.
 group: product
-status: In development, preparing an Android alpha
+status: In development, preparing a closed test on Google Play
 stack: [Godot 4, GDScript, GUT, GitHub Actions]
-order: 6
+order: 5
 ---
 
 ## The idea
@@ -24,8 +24,12 @@ symbols per turn. Between runs a village hub unlocks permanent progress.
 
 Complete runs are playable end to end: roughly 60 enemies and bosses with rotating encounter
 variants per act, a map per act, rewards, a campfire, a shop, events, a bestiary and an
-in-game book, ten difficulty steps, vows that restrict a run in exchange for a bonus, and a
-relic system now being extended to about fifty new relics.
+in-game book, ten difficulty steps, vows that restrict a run in exchange for a bonus, and about
+fifty relics across the three heroes.
+
+The Google Play listing is ready in all nine languages, with its icon, feature graphics and
+screenshots. The store build contains only the free part of the game, stripped at export, and a
+one-time in-app purchase to unlock the full version is specified.
 
 It ships in nine languages (Ukrainian, English, Polish, Romanian, Hungarian, Spanish, Italian,
 French, German); a test enforces that every string exists in every language with identical

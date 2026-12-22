@@ -15,7 +15,7 @@ A blocky, voxel-style FPS you play in a browser tab, no install. Players sign in
 lobby, get placed into a match on a game server, and earn currency, items and quest progress
 that carry over between matches. Around the match there is a whole platform: a shop,
 inventory, a player-to-player market, chat, friends, quests, premium status, moderation tools
-and an admin panel.
+and an admin panel. Server-side bots can fill a match, steering around walls by ground flow fields.
 
 The voxel look is a deliberate engineering choice as much as a style. Box geometry keeps
 collision simple and cheap to run on both server and client, and makes characters, maps and
